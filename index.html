@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_30bd46c35a58356d00e9d8f91ed40ac8 {
+                #map_40672f3ef5ece504226c0d18e154226c {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -202,14 +202,14 @@ function caricaSalvate() {
 
     
     
-            <div class="folium-map" id="map_30bd46c35a58356d00e9d8f91ed40ac8" ></div>
+            <div class="folium-map" id="map_40672f3ef5ece504226c0d18e154226c" ></div>
         
 </body>
 <script>
     
     
-            var map_30bd46c35a58356d00e9d8f91ed40ac8 = L.map(
-                "map_30bd46c35a58356d00e9d8f91ed40ac8",
+            var map_40672f3ef5ece504226c0d18e154226c = L.map(
+                "map_40672f3ef5ece504226c0d18e154226c",
                 {
                     center: [44.5, 8.2],
                     crs: L.CRS.EPSG3857,
@@ -226,7 +226,7 @@ function caricaSalvate() {
 
         
     
-            var tile_layer_065dd0e79009ab84e1b6a23ec0ce2f55 = L.tileLayer(
+            var tile_layer_fc234373b1205d371159f3f411cf5a31 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -243,11 +243,195 @@ function caricaSalvate() {
             );
         
     
-            tile_layer_065dd0e79009ab84e1b6a23ec0ce2f55.addTo(map_30bd46c35a58356d00e9d8f91ed40ac8);
+            tile_layer_fc234373b1205d371159f3f411cf5a31.addTo(map_40672f3ef5ece504226c0d18e154226c);
         
     
-            var heat_map_10fdc3621cbaaec14d849d14674ccecf = L.heatLayer(
-                [],
+            var circle_marker_4242e291dc2eb64d6ce08db3a3e5138d = L.circleMarker(
+                [44.478, 8.489],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_2a348b276937c96503f47776e4651a0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ccb37d34a1d0cccfa0e26c8661e1990d = $(`<div id="html_ccb37d34a1d0cccfa0e26c8661e1990d" style="width: 100.0%; height: 100.0%;"><b>Sassello (SV)</b><br>Probabilità Funghi: <b>90.0%</b><br>Pioggia 7gg: 114.1 mm<br>Vento Max: 10.5 km/h</div>`)[0];
+                popup_2a348b276937c96503f47776e4651a0a.setContent(html_ccb37d34a1d0cccfa0e26c8661e1990d);
+            
+        
+
+        circle_marker_4242e291dc2eb64d6ce08db3a3e5138d.bindPopup(popup_2a348b276937c96503f47776e4651a0a)
+        ;
+
+        
+    
+    
+            var circle_marker_05bf63694f2cc6aea70a55756bd88fda = L.circleMarker(
+                [44.235, 8.113],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_ca7879b48171afcf3546984f9b4ca9fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_053b8bdde9ead3184b17bb132dbabfdf = $(`<div id="html_053b8bdde9ead3184b17bb132dbabfdf" style="width: 100.0%; height: 100.0%;"><b>Calizzano (SV)</b><br>Probabilità Funghi: <b>66.4%</b><br>Pioggia 7gg: 105.1 mm<br>Vento Max: 16.4 km/h</div>`)[0];
+                popup_ca7879b48171afcf3546984f9b4ca9fe.setContent(html_053b8bdde9ead3184b17bb132dbabfdf);
+            
+        
+
+        circle_marker_05bf63694f2cc6aea70a55756bd88fda.bindPopup(popup_ca7879b48171afcf3546984f9b4ca9fe)
+        ;
+
+        
+    
+    
+            var circle_marker_90ed2615ab55f52a58454cd83e24bfa6 = L.circleMarker(
+                [44.547, 9.452],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_8ecdb24622365a4676cc5f3c452e83fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4ced663c73ff5b22257ae62ac9608a0 = $(`<div id="html_c4ced663c73ff5b22257ae62ac9608a0" style="width: 100.0%; height: 100.0%;"><b>Santo Stefano d'Aveto (GE)</b><br>Probabilità Funghi: <b>10.0%</b><br>Pioggia 7gg: 109.3 mm<br>Vento Max: 35.7 km/h</div>`)[0];
+                popup_8ecdb24622365a4676cc5f3c452e83fe.setContent(html_c4ced663c73ff5b22257ae62ac9608a0);
+            
+        
+
+        circle_marker_90ed2615ab55f52a58454cd83e24bfa6.bindPopup(popup_8ecdb24622365a4676cc5f3c452e83fe)
+        ;
+
+        
+    
+    
+            var circle_marker_7aeb99a8819068c00e03391b08b15cee = L.circleMarker(
+                [44.52, 9.158],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_b75a8c260d803ff8b278304b27175713 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbdb7fb5216dad3453604b78903a3130 = $(`<div id="html_dbdb7fb5216dad3453604b78903a3130" style="width: 100.0%; height: 100.0%;"><b>Torriglia (GE)</b><br>Probabilità Funghi: <b>10.0%</b><br>Pioggia 7gg: 87.1 mm<br>Vento Max: 27.8 km/h</div>`)[0];
+                popup_b75a8c260d803ff8b278304b27175713.setContent(html_dbdb7fb5216dad3453604b78903a3130);
+            
+        
+
+        circle_marker_7aeb99a8819068c00e03391b08b15cee.bindPopup(popup_b75a8c260d803ff8b278304b27175713)
+        ;
+
+        
+    
+    
+            var circle_marker_1123072c4dde240e0e254c33af09a1d3 = L.circleMarker(
+                [44.321, 7.676],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_3f1b1ba3d92428c40b305ed9a0a96b5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bbcae6a415490b635aeb8c86c32bd76 = $(`<div id="html_0bbcae6a415490b635aeb8c86c32bd76" style="width: 100.0%; height: 100.0%;"><b>Chiusa di Pesio (CN)</b><br>Probabilità Funghi: <b>17.1%</b><br>Pioggia 7gg: 28.2 mm<br>Vento Max: 12.2 km/h</div>`)[0];
+                popup_3f1b1ba3d92428c40b305ed9a0a96b5c.setContent(html_0bbcae6a415490b635aeb8c86c32bd76);
+            
+        
+
+        circle_marker_1123072c4dde240e0e254c33af09a1d3.bindPopup(popup_3f1b1ba3d92428c40b305ed9a0a96b5c)
+        ;
+
+        
+    
+    
+            var circle_marker_251fec2d6b64debfb38343abcfe269fd = L.circleMarker(
+                [44.148, 7.913],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_6ec586a6f0c88b918bc675013ca9acea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52af44c6499e6d09321bfc3ff2cb86f6 = $(`<div id="html_52af44c6499e6d09321bfc3ff2cb86f6" style="width: 100.0%; height: 100.0%;"><b>Ormea (CN)</b><br>Probabilità Funghi: <b>42.9%</b><br>Pioggia 7gg: 50.0 mm<br>Vento Max: 18.7 km/h</div>`)[0];
+                popup_6ec586a6f0c88b918bc675013ca9acea.setContent(html_52af44c6499e6d09321bfc3ff2cb86f6);
+            
+        
+
+        circle_marker_251fec2d6b64debfb38343abcfe269fd.bindPopup(popup_6ec586a6f0c88b918bc675013ca9acea)
+        ;
+
+        
+    
+    
+            var circle_marker_d95dd66c90d2114f0b1fb0c2941d087b = L.circleMarker(
+                [44.675, 8.469],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_0b47cd513ce0cddd43ea2b2b9ec50e73 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fcfae4c4fa5896cba2c7ea79c1acf38a = $(`<div id="html_fcfae4c4fa5896cba2c7ea79c1acf38a" style="width: 100.0%; height: 100.0%;"><b>Acqui Terme (AL)</b><br>Probabilità Funghi: <b>90.0%</b><br>Pioggia 7gg: 118.2 mm<br>Vento Max: 10.5 km/h</div>`)[0];
+                popup_0b47cd513ce0cddd43ea2b2b9ec50e73.setContent(html_fcfae4c4fa5896cba2c7ea79c1acf38a);
+            
+        
+
+        circle_marker_d95dd66c90d2114f0b1fb0c2941d087b.bindPopup(popup_0b47cd513ce0cddd43ea2b2b9ec50e73)
+        ;
+
+        
+    
+    
+            var circle_marker_e736a640f1de58413fbf9fe695fc3376 = L.circleMarker(
+                [45.813, 8.258],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_40672f3ef5ece504226c0d18e154226c);
+        
+    
+        var popup_e994eced66565e62749f8c4b861ac809 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ba886700bfdb4dce75fbd656423d522 = $(`<div id="html_3ba886700bfdb4dce75fbd656423d522" style="width: 100.0%; height: 100.0%;"><b>Varallo Sesia (VC)</b><br>Probabilità Funghi: <b>90.0%</b><br>Pioggia 7gg: 81.6 mm<br>Vento Max: 10.5 km/h</div>`)[0];
+                popup_e994eced66565e62749f8c4b861ac809.setContent(html_3ba886700bfdb4dce75fbd656423d522);
+            
+        
+
+        circle_marker_e736a640f1de58413fbf9fe695fc3376.bindPopup(popup_e994eced66565e62749f8c4b861ac809)
+        ;
+
+        
+    
+    
+            var heat_map_96c6de48e932eecdcfada752648da4f4 = L.heatLayer(
+                [[44.478, 8.489, 0.9], [44.235, 8.113, 0.664], [44.547, 9.452, 0.1], [44.52, 9.158, 0.1], [44.321, 7.676, 0.171], [44.148, 7.913, 0.429], [44.675, 8.469, 0.9], [45.813, 8.258, 0.9]],
                 {
   "minOpacity": 0.5,
   "maxZoom": 10,
@@ -257,7 +441,7 @@ function caricaSalvate() {
             );
         
     
-            heat_map_10fdc3621cbaaec14d849d14674ccecf.addTo(map_30bd46c35a58356d00e9d8f91ed40ac8);
+            heat_map_96c6de48e932eecdcfada752648da4f4.addTo(map_40672f3ef5ece504226c0d18e154226c);
         
 </script>
 </html>
